@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siva Nithish Kumar S — Full-Stack Developer Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Siva Nithish Kumar S — Full-Stack Developer skilled in React.js, Node.js, Express.js, MongoDB, REST APIs, JWT authentication, and RAG AI applications." />
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans, Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <!-- ======================== A. TOP NAVIGATION BAR ======================== -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Siva Nithish Kumar Home">
+        Siva Nithish<span class="logo-dot">.</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+          <li><a href="#work" class="nav-link" data-section="work">Work</a></li>
+          <li><a href="#testimonials" class="nav-link" data-section="testimonials">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-dark btn-nav-cta" data-open-modal="contact-modal">
+          <i data-lucide="send" class="icon-sm"></i>
+          <span>Let's Talk</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu"
+          aria-expanded="false">
+          <i data-lucide="menu" class="icon-md"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about">About</a></li>
+        <li><a href="#services" class="mobile-nav-link" data-section="services">Services</a></li>
+        <li><a href="#work" class="mobile-nav-link" data-section="work">Work</a></li>
+        <li><a href="#testimonials" class="mobile-nav-link" data-section="testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button type="button" class="btn btn-dark mobile-cta-btn" data-open-modal="contact-modal">
+        <i data-lucide="send" class="icon-sm"></i>
+        <span>Let's Talk</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== B. HERO SECTION ======================== -->
+    <section class="hero-section section-anchor" id="home">
+      <div class="container hero-grid">
+        <!-- Left Column -->
+        <div class="hero-content">
+          <p class="eyebrow">HELLO, I'M —</p>
+
+          <h1 class="hero-title">
+            Siva Nithish Kumar
+            <!-- Hand-drawn terracotta wavy underline -->
+            <svg class="wavy-underline" viewBox="0 0 230 22" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path
+                d="M3 14.5C22 5.5 40 20.5 60 12C80 3.5 98 19.5 119 11.5C140 3.5 158 18.5 178 10.5C198 2.5 214 14 227 9.5"
+                stroke="#D98A4E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle">
+            A Full-Stack Developer Who Builds <em class="italic-serif">Digital Experiences</em> That People Love.
+          </p>
+
+          <p class="hero-bio">
+            B.Tech Information Technology student &amp; MERN stack builder crafting
+            scalable web apps, secure REST APIs.
+          </p>
+
+          <!-- Action Row -->
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-dark">
+              <span>View My Work</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <button type="button" class="btn btn-white" data-open-modal="intro-modal">
+              <span class="play-icon-circle" aria-hidden="true">
+                <i data-lucide="play" class="icon-xs"></i>
+              </span>
+              <span>Watch Intro</span>
+            </button>
+          </div>
+
+          <!-- Bottom Trust Row -->
+          <div class="hero-trust-row">
+            <div class="social-links" aria-label="Social Links">
+              <a href="https://www.linkedin.com/in/siva-nithish-kumar-a40148318/" target="_blank"
+                rel="noopener noreferrer" class="social-icon-link" aria-label="LinkedIn" title="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a href="https://github.com/Siva2129" target="_blank" rel="noopener noreferrer" class="social-icon-link"
+                aria-label="GitHub" title="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                  </path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </a>
+              <a href="mailto:sivanithishkumar8438@gmail.com" class="social-icon-link" aria-label="Email Siva"
+                title="Email: sivanithishkumar8438@gmail.com">
+                <i data-lucide="mail" class="icon-sm"></i>
+              </a>
+              <a href="tel:+917448726121" class="social-icon-link" aria-label="Call Siva" title="Phone: +91 7448726121">
+                <i data-lucide="phone" class="icon-sm"></i>
+              </a>
+            </div>
+
+            <span class="trust-divider" aria-hidden="true"></span>
+
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for new projects</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="hero-visual">
+          <!-- Top-left handwritten doodle -->
+          <div class="doodle-note doodle-hero-top" aria-hidden="true">
+            <span class="handwritten">Good Code<br />Brighter Tomorrow</span>
+            <svg class="doodle-arrow-curve" viewBox="0 0 76 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 10C26 4 50 14 62 40" stroke="#6E6E6E" stroke-width="1.8" stroke-linecap="round"
+                stroke-dasharray="2 0" />
+              <path d="M52 36L63 42L66 29" stroke="#6E6E6E" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <div class="hero-portrait-frame">
+            <img src="assets/hero-portrait.jpg" alt="Portrait of Siva Nithish Kumar S, Full-Stack Developer"
+              class="hero-portrait-img" />
+
+            <!-- Floating Top-Right Badge -->
+            <div class="floating-badge badge-top-right">
+              <span class="badge-icon-wrap badge-peach">
+                <i data-lucide="layers" class="icon-sm"></i>
+              </span>
+              <div class="badge-text">
+                <strong>MERN &amp; RAG AI</strong>
+                <span>Full-Stack Builder</span>
+              </div>
+            </div>
+
+            <!-- Floating Bottom-Left Badge -->
+            <div class="floating-badge badge-bottom-left">
+              <span class="badge-icon-wrap badge-mint">
+                <i data-lucide="briefcase" class="icon-sm"></i>
+              </span>
+              <div class="badge-text">
+                <strong>CodeAlpha Intern</strong>
+                <span>Full-Stack Development</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom-right handwritten doodle -->
+          <div class="doodle-note doodle-hero-bottom" aria-hidden="true">
+            <span class="handwritten">Ideas · Build · Deploy · Repeat</span>
+            <svg class="doodle-heart" viewBox="0 0 28 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14 23C14 23 3 16.2 3 8.8C3 5.4 5.7 3 8.8 3C10.9 3 12.8 4.1 14 5.8C15.2 4.1 17.1 3 19.2 3C22.3 3 25 5.4 25 8.8C25 16.2 14 23 14 23Z"
+                stroke="#D98A4E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== C. ABOUT ME SECTION ======================== -->
+    <section class="about-section section-anchor" id="about">
+      <div class="container about-grid">
+        <!-- Left Portrait with Spark Lines -->
+        <div class="about-media-wrap">
+          <svg class="about-sparks" viewBox="0 0 46 68" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <path d="M26 10L10 4" stroke="#D98A4E" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M22 28L4 27" stroke="#6E6E6E" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M25 47L11 56" stroke="#D98A4E" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+
+          <div class="about-image-frame">
+            <img src="assets/about-workspace.jpg" alt="Minimalist developer desk of Siva Nithish Kumar"
+              class="about-image" />
+          </div>
+        </div>
+
+        <!-- Center Bio -->
+        <div class="about-bio-col">
+          <p class="eyebrow">ABOUT ME —</p>
+          <h2 class="section-title">Turning Ideas Into Meaningful Experiences</h2>
+          <p class="section-copy">
+            I'm an aspiring Full-Stack Developer pursuing a B.Tech in Information Technology at
+            <strong>MNM Jain Engineering College, Anna University</strong> (2023–2027),
+            from Nagercoil, Kanyakumari. I specialize in JavaScript, React.js, Node.js, Express.js,
+            and MongoDB — building practical web solutions with clean REST APIs and JWT security.
+          </p>
+          <p class="section-copy">
+            From developing a full-stack E-Commerce store during my <strong>CodeAlpha</strong>
+            internship to exploring Retrieval-Augmented Generation (RAG) at the
+            <strong>VIT Chennai Hackathon</strong>, I pair technical rigor with thoughtful UX.
+          </p>
+
+          <div class="about-cta-row">
+            <button type="button" class="btn btn-dark" data-open-modal="resume-modal">
+              <i data-lucide="download" class="icon-sm"></i>
+              <span>Download Resume</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Vertical Metrics Stack -->
+        <div class="about-metrics-col">
+          <div class="metrics-stack">
+            <div class="metric-row">
+              <div class="metric-icon-box bg-peach">
+                <i data-lucide="folder-git-2" class="icon-md"></i>
+              </div>
+              <div class="metric-info">
+                <span class="metric-value">3+</span>
+                <span class="metric-label">Full-Stack &amp; AI Apps</span>
+              </div>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-icon-box bg-sky">
+                <i data-lucide="cpu" class="icon-md"></i>
+              </div>
+              <div class="metric-info">
+                <span class="metric-value">8+</span>
+                <span class="metric-label">Technologies &amp; Tools</span>
+              </div>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-icon-box bg-mint">
+                <i data-lucide="award" class="icon-md"></i>
+              </div>
+              <div class="metric-info">
+                <span class="metric-value">2026</span>
+                <span class="metric-label">CodeAlpha Intern &amp; B.Tech IT</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="doodle-note doodle-about-bottom" aria-hidden="true">
+            <span class="handwritten">Build A Better Web</span>
+            <svg class="doodle-arrow-up-right" viewBox="0 0 38 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 24C14 19 23 13 31 6" stroke="#6E6E6E" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M22 6L32 5L30 15" stroke="#6E6E6E" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== D. SKILLS & SERVICES SECTION ======================== -->
+    <section class="services-section section-anchor" id="services">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="eyebrow">WHAT I DO</p>
+          <div class="title-with-sparks">
+            <svg class="title-spark-left" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path d="M22 8L8 4" stroke="#D98A4E" stroke-width="2" stroke-linecap="round" />
+              <path d="M20 17L4 18" stroke="#6E6E6E" stroke-width="2" stroke-linecap="round" />
+              <path d="M22 24L11 26" stroke="#D98A4E" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <h2 class="section-title">Skills &amp; Services</h2>
+            <svg class="title-spark-right" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path d="M6 8L20 4" stroke="#D98A4E" stroke-width="2" stroke-linecap="round" />
+              <path d="M8 17L24 18" stroke="#6E6E6E" stroke-width="2" stroke-linecap="round" />
+              <path d="M6 24L17 26" stroke="#D98A4E" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1: Frontend Engineering -->
+          <article class="service-card bg-peach" data-service-id="frontend">
+            <div class="service-icon-wrap">
+              <i data-lucide="pen-tool" class="icon-lg"></i>
+            </div>
+            <h3 class="service-title">Frontend Engineering</h3>
+            <p class="service-desc">
+              Responsive, clean user interfaces crafted with React.js, HTML5, CSS3, modern
+              JavaScript, and seamless Axios API integration.
+            </p>
+            <button type="button" class="circle-arrow-btn circle-arrow-white service-detail-trigger"
+              data-service-id="frontend" aria-label="View Frontend Engineering skills">
+              <i data-lucide="arrow-right" class="icon-sm"></i>
+            </button>
+          </article>
+
+          <!-- Card 2: Backend & REST APIs -->
+          <article class="service-card bg-sky" data-service-id="backend">
+            <div class="service-icon-wrap">
+              <i data-lucide="code-2" class="icon-lg"></i>
+            </div>
+            <h3 class="service-title">Backend &amp; REST APIs</h3>
+            <p class="service-desc">
+              Scalable Node.js and Express.js backend routes featuring secure JWT authentication,
+              bcryptjs password hashing, and role access.
+            </p>
+            <button type="button" class="circle-arrow-btn circle-arrow-white service-detail-trigger"
+              data-service-id="backend" aria-label="View Backend & REST API skills">
+              <i data-lucide="arrow-right" class="icon-sm"></i>
+            </button>
+          </article>
+
+          <!-- Card 3: Database & MERN Architecture -->
+          <article class="service-card bg-mint" data-service-id="database">
+            <div class="service-icon-wrap">
+              <i data-lucide="palette" class="icon-lg"></i>
+            </div>
+            <h3 class="service-title">MERN &amp; Databases</h3>
+            <p class="service-desc">
+              End-to-end MongoDB &amp; Mongoose data modeling for inventory tracking, product
+              catalogs, and deployed full-stack web apps.
+            </p>
+            <button type="button" class="circle-arrow-btn circle-arrow-white service-detail-trigger"
+              data-service-id="database" aria-label="View MERN & Database skills">
+              <i data-lucide="arrow-right" class="icon-sm"></i>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== E. FEATURED WORK ("SELECTED PROJECTS") ======================== -->
+    <section class="work-section section-anchor" id="work">
+      <div class="container">
+        <div class="work-header-row">
+          <div class="work-header-spacer" aria-hidden="true"></div>
+          <div class="section-header-center">
+            <p class="eyebrow">FEATURED WORK</p>
+            <h2 class="section-title">Selected Projects</h2>
+          </div>
+          <a href="https://github.com/Siva2129" target="_blank" rel="noopener noreferrer" class="view-all-link">
+            <span>View All Projects</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-project-id="stock">
+            <div class="project-thumb-wrap">
+              <img src="assets/project-stock.jpg" alt="Stock Management System MERN web application interface"
+                class="project-thumb" />
+            </div>
+            <div class="project-footer">
+              <div>
+                <h3 class="project-title">Stock Management System</h3>
+                <p class="project-category">MERN Stack · Web App</p>
+              </div>
+              <button type="button" class="circle-arrow-btn circle-arrow-gray project-detail-trigger"
+                data-project-id="stock" aria-label="Inspect Stock Management System">
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== F. TESTIMONIALS SECTION ======================== -->
+    <section class="testimonials-section section-anchor" id="testimonials">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="eyebrow">TESTIMONIALS</p>
+          <h2 class="section-title">What Collaborators Say</h2>
+        </div>
+
+        <div class="testimonials-carousel-wrap">
+          <button type="button" class="carousel-nav-btn carousel-prev" id="testimonialPrev"
+            aria-label="Previous testimonials">
+            <i data-lucide="chevron-left" class="icon-md"></i>
+          </button>
+
+          <div class="testimonials-grid" id="testimonialsGrid">
+            <!-- Populated and paginated dynamically by script.js -->
+          </div>
+
+          <button type="button" class="carousel-nav-btn carousel-next" id="testimonialNext"
+            aria-label="Next testimonials">
+            <i data-lucide="chevron-right" class="icon-md"></i>
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="testimonialDots" aria-label="Testimonial slides"></div>
+      </div>
+    </section>
+
+    <!-- ======================== G. FULL-WIDTH CTA BANNER ======================== -->
+    <section class="cta-section section-anchor" id="contact">
+      <div class="container">
+        <div class="cta-banner">
+          <!-- Left Photo -->
+          <div class="cta-media">
+            <img src="assets/cta-workspace.jpg" alt="Sunlit creative workspace with greenery" class="cta-media-img" />
+            <div class="cta-media-fade" aria-hidden="true"></div>
+          </div>
+
+          <!-- Center Copy -->
+          <div class="cta-copy">
+            <p class="eyebrow">LET'S WORK TOGETHER —</p>
+            <h2 class="section-title cta-title">Have a Project in Mind?</h2>
+            <p class="cta-subtext">
+              Looking for a dedicated MERN stack developer for your team, internship, or next web
+              product? I'd love to connect from Nagercoil or remotely.
+            </p>
+            <div class="cta-contact-chips">
+              <a href="mailto:sivanithishkumar8438@gmail.com" class="contact-chip">
+                <i data-lucide="mail" class="icon-xs"></i>
+                <span>sivanithishkumar8438@gmail.com</span>
+              </a>
+              <a href="tel:+917448726121" class="contact-chip">
+                <i data-lucide="phone" class="icon-xs"></i>
+                <span>+91 7448726121</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Action + Doodle -->
+          <div class="cta-action-col">
+            <button type="button" class="btn btn-dark" data-open-modal="contact-modal">
+              <span>Get In Touch</span>
+              <span aria-hidden="true">→</span>
+            </button>
+
+            <div class="doodle-note doodle-cta" aria-hidden="true">
+              <span class="handwritten">Great Ideas Start with a Conversation</span>
+              <svg class="doodle-heart" viewBox="0 0 28 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M14 23C14 23 3 16.2 3 8.8C3 5.4 5.7 3 8.8 3C10.9 3 12.8 4.1 14 5.8C15.2 4.1 17.1 3 19.2 3C22.3 3 25 5.4 25 8.8C25 16.2 14 23 14 23Z"
+                  stroke="#D98A4E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== H. MINIMAL FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">Siva Nithish<span class="logo-dot">.</span></a>
+        <p class="footer-tagline">Full-Stack Developer · Nagercoil, Kanyakumari</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-right">
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/siva-nithish-kumar-a40148318/" target="_blank" rel="noopener noreferrer"
+            class="social-icon-link" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect width="4" height="12" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="https://github.com/Siva2129" target="_blank" rel="noopener noreferrer" class="social-icon-link"
+            aria-label="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+              </path>
+              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+            </svg>
+          </a>
+          <a href="mailto:sivanithishkumar8438@gmail.com" class="social-icon-link" aria-label="Email">
+            <i data-lucide="mail" class="icon-sm"></i>
+          </a>
+          <a href="tel:+917448726121" class="social-icon-link" aria-label="Phone">
+            <i data-lucide="phone" class="icon-sm"></i>
+          </a>
+        </div>
+        <p class="footer-copy">© 2026 Siva Nithish Kumar S. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== INTERACTIVE MODALS ======================== -->
+
+  <!-- 1. Watch Intro Modal -->
+  <div class="modal-overlay" id="intro-modal" role="dialog" aria-modal="true" aria-labelledby="introModalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+        <i data-lucide="x" class="icon-md"></i>
+      </button>
+      <p class="eyebrow">QUICK INTRO —</p>
+      <h3 class="modal-title" id="introModalTitle">Hi, I'm Siva Nithish Kumar S</h3>
+      <p class="modal-lead">
+        B.Tech Information Technology undergraduate at MNM Jain Engineering College (Anna
+        University) passionate about turning complex requirements into fast, reliable full-stack
+        web applications.
+      </p>
+      <div class="intro-highlights">
+        <div class="intro-highlight-item bg-peach">
+          <strong>MERN Stack Core</strong>
+          <span>React.js, Node.js, Express.js &amp; MongoDB with Axios &amp; Mongoose</span>
+        </div>
+        <div class="intro-highlight-item bg-sky">
+          <strong>Auth &amp; Security</strong>
+          <span>JSON Web Tokens (JWT) &amp; bcryptjs authentication flows</span>
+        </div>
+        <div class="intro-highlight-item bg-mint">
+          <strong>Hackathons &amp; AI</strong>
+          <span>VIT Chennai Medical RAG Chatbot &amp; CodeAlpha Virtual Internship</span>
+        </div>
+      </div>
+      <div class="modal-footer-actions">
+        <a href="#work" class="btn btn-dark" data-close-modal>
+          <span>Explore My Projects</span>
+          <span>→</span>
+        </a>
+        <a href="https://github.com/Siva2129" target="_blank" rel="noopener noreferrer" class="btn btn-white">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+            </path>
+            <path d="M9 18c-4.51 2-5-2-7-2"></path>
+          </svg>
+          <span>GitHub Profile</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Detail Modal (Projects & Services) -->
+  <div class="modal-overlay" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle"
+    hidden>
+    <div class="modal-card modal-card-wide">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+        <i data-lucide="x" class="icon-md"></i>
+      </button>
+      <p class="eyebrow" id="detailModalEyebrow">DETAILS</p>
+      <h3 class="modal-title" id="detailModalTitle">Title</h3>
+      <p class="modal-lead" id="detailModalSubtitle"></p>
+      <div id="detailModalBody" class="detail-modal-body"></div>
+      <div class="modal-footer-actions" id="detailModalFooter"></div>
+    </div>
+  </div>
+
+  <!-- 3. Resume Preview & Print/Download Modal -->
+  <div class="modal-overlay" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle"
+    hidden>
+    <div class="modal-card modal-card-wide resume-modal-card">
+      <button type="button" class="modal-close no-print" data-close-modal aria-label="Close modal">
+        <i data-lucide="x" class="icon-md"></i>
+      </button>
+
+      <div class="resume-sheet" id="resumeSheet">
+        <div class="resume-top">
+          <div>
+            <h3 class="resume-name" id="resumeModalTitle">SIVA NITHISH KUMAR S</h3>
+            <p class="resume-meta">
+              sivanithishkumar8438@gmail.com · +91 7448726121 · Nagercoil, Kanyakumari
+            </p>
+            <p class="resume-meta">
+              GitHub: github.com/Siva2129 · LinkedIn: linkedin.com/in/siva-nithish-kumar-a40148318
+            </p>
+          </div>
+          <div class="resume-actions no-print">
+            <button type="button" class="btn btn-dark btn-sm" id="printResumeBtn">
+              <i data-lucide="printer" class="icon-xs"></i>
+              <span>Print / Save PDF</span>
+            </button>
+            <button type="button" class="btn btn-white btn-sm" id="downloadResumeTxtBtn">
+              <i data-lucide="download" class="icon-xs"></i>
+              <span>Download .txt</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="resume-block">
+          <h4>SUMMARY</h4>
+          <p>
+            Aspiring Full-Stack Developer skilled in JavaScript, React.js, Node.js, Express.js, and
+            MongoDB. Experienced in developing full-stack web applications, REST APIs, and
+            authentication systems. Interested in building practical software solutions and
+            continuously improving technical skills.
+          </p>
+        </div>
+
+        <div class="resume-block">
+          <h4>PROJECTS &amp; EXPERIENCE</h4>
+          <ul>
+            <li>
+              <strong>Full Stack Developer Intern | CodeAlpha</strong> (1 July 2026 – 30 July 2026):
+              Developed a Simple E-Commerce Store using the MERN stack, JWT &amp; bcryptjs auth,
+              Node.js/Express.js REST APIs, MongoDB/Mongoose, and React.js + Axios.
+            </li>
+            <li>
+              <strong>Stock Management System | MERN Stack:</strong> Built a web-based stock
+              management app using React.js, Node.js, Express.js, and MongoDB with JWT auth,
+              inventory API routes, and full-stack deployment.
+            </li>
+            <li>
+              <strong>Medical AI Chatbot | Hackathon Project:</strong> Participated in a VIT Chennai
+              hackathon focused on a medical AI chatbot using Retrieval-Augmented Generation (RAG)
+              for context-based responses.
+            </li>
+          </ul>
+        </div>
+
+        <div class="resume-two-col">
+          <div class="resume-block">
+            <h4>EDUCATION</h4>
+            <ul>
+              <li><strong>B.Tech – Information Technology</strong>, MNM Jain Engineering College, Anna University
+                (2023–Present)</li>
+              <li>Higher Secondary Education (HSE) | 2022–2023</li>
+              <li>Secondary School Leaving Certificate (SSLC) | 2020–2021</li>
+            </ul>
+          </div>
+          <div class="resume-block">
+            <h4>SKILLS &amp; CERTIFICATES</h4>
+            <ul>
+              <li><strong>Frontend:</strong> HTML, CSS, JavaScript, React.js</li>
+              <li><strong>Backend &amp; DB:</strong> Node.js, Express.js, MongoDB</li>
+              <li><strong>Tools:</strong> Git, Visual Studio Code</li>
+              <li><strong>Certificate:</strong> Google – Python Course, Coursera</li>
+              <li><strong>Soft Skills:</strong> Communication &amp; teamwork, Time management, Adaptability</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Contact / Let's Talk Modal -->
+  <div class="modal-overlay" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle"
+    hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+        <i data-lucide="x" class="icon-md"></i>
+      </button>
+      <p class="eyebrow">GET IN TOUCH —</p>
+      <h3 class="modal-title" id="contactModalTitle">Let's Build Something Together</h3>
+      <p class="modal-lead">
+        Reach out directly via email or phone, or send a quick message below.
+      </p>
+
+      <div class="quick-contact-bar">
+        <button type="button" class="copy-email-btn" id="copyEmailBtn">
+          <i data-lucide="copy" class="icon-xs"></i>
+          <span id="copyEmailLabel">Copy: sivanithishkumar8438@gmail.com</span>
+        </button>
+        <a href="tel:+917448726121" class="copy-email-btn">
+          <i data-lucide="phone" class="icon-xs"></i>
+          <span>+91 7448726121</span>
+        </a>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <label class="form-field">
+          <span>Your Name</span>
+          <input type="text" name="name" placeholder="Jane Doe" required />
+        </label>
+        <label class="form-field">
+          <span>Your Email</span>
+          <input type="email" name="email" placeholder="jane@company.com" required />
+        </label>
+        <label class="form-field">
+          <span>Message</span>
+          <textarea name="message" rows="3" placeholder="Tell me about your project or opportunity..."
+            required></textarea>
+        </label>
+        <button type="submit" class="btn btn-dark form-submit-btn">
+          <i data-lucide="send" class="icon-sm"></i>
+          <span>Send Message</span>
+        </button>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
